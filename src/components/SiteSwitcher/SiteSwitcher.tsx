@@ -3,6 +3,7 @@ import { siteOptions, siteType } from "../../data/content";
 import styles from "./SiteSwitcher.module.css";
 
 export default function SiteSwitcher() {
+  return <></>
   const handleChange = (event: ChangeEvent<HTMLSelectElement>) => {
     const url = new URL(window.location.href);
     url.searchParams.set("site", event.target.value);
